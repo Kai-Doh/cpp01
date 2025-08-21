@@ -1,0 +1,8 @@
+Hello world
+Hello universe
+This is a test file.
+Hello again and again
+Goodbye world
+The word Hello appears multiple times.
+This line has no replacements.
+Hello final line.
